@@ -1,0 +1,230 @@
+{
+  "_ContactForm-aeb7bcae.js": {
+    "file": "assets/ContactForm-aeb7bcae.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ]
+  },
+  "_PostForm-bdcd44bb.js": {
+    "file": "assets/PostForm-bdcd44bb.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ]
+  },
+  "_formatters-f3197858.js": {
+    "file": "assets/formatters-f3197858.js",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_index-7e977eec.js": {
+    "file": "assets/index-7e977eec.js",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.css": {
+    "file": "assets/index-0e0d2ef5.css",
+    "src": "index.css"
+  },
+  "index.html": {
+    "css": [
+      "assets/index-0e0d2ef5.css"
+    ],
+    "dynamicImports": [
+      "pages/AboutPage/AboutPage.tsx",
+      "pages/BlogPostPage/BlogPostPage.tsx",
+      "pages/ContactUsPage/ContactUsPage.tsx",
+      "pages/DoublePage/DoublePage.tsx",
+      "pages/ForgotPasswordPage/ForgotPasswordPage.tsx",
+      "pages/LoginPage/LoginPage.tsx",
+      "pages/NotFoundPage/NotFoundPage.tsx",
+      "pages/ProfilePage/ProfilePage.tsx",
+      "pages/ResetPasswordPage/ResetPasswordPage.tsx",
+      "pages/SignupPage/SignupPage.tsx",
+      "pages/WaterfallPage/WaterfallPage.tsx",
+      "pages/Contact/ContactPage/ContactPage.tsx",
+      "pages/Contact/ContactsPage/ContactsPage.tsx",
+      "pages/Contact/EditContactPage/EditContactPage.tsx",
+      "pages/Contact/NewContactPage/NewContactPage.tsx",
+      "pages/Post/EditPostPage/EditPostPage.tsx",
+      "pages/Post/NewPostPage/NewPostPage.tsx",
+      "pages/Post/PostPage/PostPage.tsx",
+      "pages/Post/PostsPage/PostsPage.tsx"
+    ],
+    "file": "assets/index-cd9d3ce3.js",
+    "isEntry": true,
+    "src": "index.html"
+  },
+  "pages/AboutPage/AboutPage.tsx": {
+    "file": "assets/AboutPage-26b4c3f1.js",
+    "imports": [
+      "index.html"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/AboutPage/AboutPage.tsx"
+  },
+  "pages/BlogPostPage/BlogPostPage.tsx": {
+    "file": "assets/BlogPostPage-5c5361a5.js",
+    "imports": [
+      "index.html"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/BlogPostPage/BlogPostPage.tsx"
+  },
+  "pages/Contact/ContactPage/ContactPage.tsx": {
+    "file": "assets/ContactPage-e3a56cf1.js",
+    "imports": [
+      "index.html",
+      "_formatters-f3197858.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Contact/ContactPage/ContactPage.tsx"
+  },
+  "pages/Contact/ContactsPage/ContactsPage.tsx": {
+    "file": "assets/ContactsPage-18bb9dd4.js",
+    "imports": [
+      "index.html",
+      "_formatters-f3197858.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Contact/ContactsPage/ContactsPage.tsx"
+  },
+  "pages/Contact/EditContactPage/EditContactPage.tsx": {
+    "file": "assets/EditContactPage-60a3ac03.js",
+    "imports": [
+      "index.html",
+      "_ContactForm-aeb7bcae.js",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Contact/EditContactPage/EditContactPage.tsx"
+  },
+  "pages/Contact/NewContactPage/NewContactPage.tsx": {
+    "file": "assets/NewContactPage-82c47b5a.js",
+    "imports": [
+      "index.html",
+      "_ContactForm-aeb7bcae.js",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Contact/NewContactPage/NewContactPage.tsx"
+  },
+  "pages/ContactUsPage/ContactUsPage.tsx": {
+    "file": "assets/ContactUsPage-7b6a3074.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/ContactUsPage/ContactUsPage.tsx"
+  },
+  "pages/DoublePage/DoublePage.tsx": {
+    "file": "assets/DoublePage-24cb503c.js",
+    "imports": [
+      "index.html"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/DoublePage/DoublePage.tsx"
+  },
+  "pages/ForgotPasswordPage/ForgotPasswordPage.tsx": {
+    "file": "assets/ForgotPasswordPage-2c42a570.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/ForgotPasswordPage/ForgotPasswordPage.tsx"
+  },
+  "pages/LoginPage/LoginPage.tsx": {
+    "file": "assets/LoginPage-af19f5da.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/LoginPage/LoginPage.tsx"
+  },
+  "pages/NotFoundPage/NotFoundPage.tsx": {
+    "file": "assets/NotFoundPage-426f4e3c.js",
+    "imports": [
+      "index.html"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/NotFoundPage/NotFoundPage.tsx"
+  },
+  "pages/Post/EditPostPage/EditPostPage.tsx": {
+    "file": "assets/EditPostPage-808881d2.js",
+    "imports": [
+      "index.html",
+      "_PostForm-bdcd44bb.js",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Post/EditPostPage/EditPostPage.tsx"
+  },
+  "pages/Post/NewPostPage/NewPostPage.tsx": {
+    "file": "assets/NewPostPage-7df39f3b.js",
+    "imports": [
+      "index.html",
+      "_PostForm-bdcd44bb.js",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Post/NewPostPage/NewPostPage.tsx"
+  },
+  "pages/Post/PostPage/PostPage.tsx": {
+    "file": "assets/PostPage-e7737996.js",
+    "imports": [
+      "index.html",
+      "_formatters-f3197858.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Post/PostPage/PostPage.tsx"
+  },
+  "pages/Post/PostsPage/PostsPage.tsx": {
+    "file": "assets/PostsPage-04508970.js",
+    "imports": [
+      "index.html",
+      "_formatters-f3197858.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/Post/PostsPage/PostsPage.tsx"
+  },
+  "pages/ProfilePage/ProfilePage.tsx": {
+    "file": "assets/ProfilePage-6c4a86e5.js",
+    "imports": [
+      "index.html"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/ProfilePage/ProfilePage.tsx"
+  },
+  "pages/ResetPasswordPage/ResetPasswordPage.tsx": {
+    "file": "assets/ResetPasswordPage-986c4966.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/ResetPasswordPage/ResetPasswordPage.tsx"
+  },
+  "pages/SignupPage/SignupPage.tsx": {
+    "file": "assets/SignupPage-3a96c579.js",
+    "imports": [
+      "index.html",
+      "_index-7e977eec.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/SignupPage/SignupPage.tsx"
+  },
+  "pages/WaterfallPage/WaterfallPage.tsx": {
+    "file": "assets/WaterfallPage-5a38668e.js",
+    "imports": [
+      "index.html"
+    ],
+    "isDynamicEntry": true,
+    "src": "pages/WaterfallPage/WaterfallPage.tsx"
+  }
+}

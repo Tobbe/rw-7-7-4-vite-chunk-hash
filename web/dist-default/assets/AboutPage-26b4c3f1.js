@@ -1,0 +1,1 @@
+import{j as t}from"./index-cd9d3ce3.js";const o=()=>t.jsx("p",{className:"font-light",children:"This site was created to demonstrate my mastery of Redwood: Look on my works, ye mighty, and despair!"});export{o as default};
