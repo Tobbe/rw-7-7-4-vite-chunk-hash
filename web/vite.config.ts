@@ -16,7 +16,15 @@ const viteConfig: UserConfig = {
   build: {
     rollupOptions: {
       output: {
-        chunkFileNames: 'assets/[name]-[hash].js',
+        chunkFileNames: (chunkInfo) => {
+          console.log('chunkInfo', chunkInfo)
+
+          if (chunkInfo.name.endsWith('Page')) {
+            return 'assets/page-[name]-[hash].js'
+          }
+
+          return 'assets/not-a-page-[name]-[hash].js'
+        },
       },
     },
   },
